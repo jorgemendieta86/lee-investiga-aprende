@@ -57,6 +57,7 @@
 .article-body h2:first-child{margin-top:0}
 .article-body p{margin:0 0 18px;color:var(--muted);font-size:1rem;line-height:1.72}
 .article-body a{overflow-wrap:anywhere}
+.article-body--supuestos p a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
 .article-body strong{color:var(--text)}
 
 /* Highlight Box */

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" fill="none" role="img" aria-labelledby="title desc">
+ <title id="title">Normalidad y otros supuestos estadísticos</title>
+ <desc id="desc">Una curva normal se conecta con cinco revisiones: independencia, linealidad, varianzas, valores extremos y distribución.</desc>
+ <defs><linearGradient id="bg" x2="960" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#0a0e1a"/><stop offset=".5" stop-color="#1b1c42"/><stop offset="1" stop-color="#0d303b"/></linearGradient><linearGradient id="line" x1="60" y1="0" x2="890" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#38b9c9"/><stop offset="1" stop-color="#a99bff"/></linearGradient></defs>
+ <rect width="960" height="400" fill="url(#bg)"/>
+ <circle cx="820" cy="60" r="160" fill="#38b9c9" opacity=".05"/>
+ <g font-family="Arial,sans-serif" text-anchor="middle">
+  <text x="480" y="53" fill="#edf8ff" font-size="25" font-weight="700">NORMALIDAD ES SOLO UNA PARTE</text>
+  <text x="480" y="82" fill="#b5bfd2" font-size="17">El diagnóstico depende de la prueba y del diseño</text>
+  <path d="M65 259H330M80 258C148 258 139 148 198 148S249 258 317 258" stroke="url(#line)" stroke-width="4"/>
+  <path d="m352 218 30 0m-9-9 9 9-9 9" stroke="#a99bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="198" y="299" fill="#e3f3ff" font-size="21" font-weight="700">Una forma normal</text>
+  <text x="198" y="325" fill="#b5bfd2" font-size="16">no verifica todo lo demás</text>
+  <g fill="#0d1526" stroke="#3b526a" stroke-width="1.5"><rect x="411" y="123" width="226" height="68" rx="14"/><rect x="655" y="123" width="226" height="68" rx="14"/><rect x="411" y="207" width="226" height="68" rx="14"/><rect x="655" y="207" width="226" height="68" rx="14"/><rect x="533" y="291" width="226" height="68" rx="14"/></g>
+  <g fill="#72dce4" font-size="19" font-weight="700"><text x="524" y="165">Independencia</text><text x="768" y="165">Linealidad</text><text x="524" y="249">Varianzas</text><text x="768" y="249">Valores extremos</text><text x="646" y="333">Distribución</text></g>
+ </g>
+</svg>
