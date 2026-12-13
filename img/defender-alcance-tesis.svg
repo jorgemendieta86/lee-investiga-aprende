@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="t d">
+<title id="t">Un tema, cuatro preguntas</title><desc id="d">La IA en trabajos universitarios puede estudiarse explorando usos, describiendo frecuencias, midiendo relaciones o evaluando un efecto.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10162b"/><stop offset="1" stop-color="#103a45"/></linearGradient></defs>
+<rect width="960" height="440" rx="20" fill="url(#bg)"/>
+<g font-family="Inter, system-ui, sans-serif" text-anchor="middle"><text x="480" y="54" fill="#76d9e4" font-size="23" font-weight="700" letter-spacing="3">UN TEMA · CUATRO PREGUNTAS</text><text x="480" y="99" fill="#f5f8ff" font-size="38" font-weight="750">IA en trabajos universitarios</text>
+<path d="M480 115v272" stroke="#76d9e4" opacity=".38" stroke-width="2"/>
+<rect x="48" y="133" width="412" height="113" rx="15" fill="#141e36" stroke="#76d9e4" stroke-width="2"/><text x="254" y="177" font-size="25" font-weight="750" fill="#76d9e4">01 · EXPLORAR</text><text x="254" y="213" font-size="24" fill="#f5f8ff">¿Qué usos aparecen?</text>
+<rect x="500" y="133" width="412" height="113" rx="15" fill="#141e36" stroke="#bcb1ff" stroke-width="2"/><text x="706" y="177" font-size="25" font-weight="750" fill="#bcb1ff">02 · DESCRIBIR</text><text x="706" y="213" font-size="24" fill="#f5f8ff">¿Con qué frecuencia?</text>
+<rect x="48" y="275" width="412" height="113" rx="15" fill="#141e36" stroke="#76d9e4" stroke-width="2"/><text x="254" y="319" font-size="25" font-weight="750" fill="#76d9e4">03 · RELACIONAR</text><text x="254" y="355" font-size="24" fill="#f5f8ff">¿Se asocia con la calidad?</text>
+<rect x="500" y="275" width="412" height="113" rx="15" fill="#141e36" stroke="#bcb1ff" stroke-width="2"/><text x="706" y="319" font-size="25" font-weight="750" fill="#bcb1ff">04 · EXPLICAR</text><text x="706" y="355" font-size="24" fill="#f5f8ff">¿Qué efecto tiene una guía?</text>
+</g></svg>
