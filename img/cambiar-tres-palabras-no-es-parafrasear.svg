@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="title desc">
+<title id="title">Cambiar tres palabras no es parafrasear</title><desc id="desc">Tres pasos: comprender, reformular y citar.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0a0e1a"/><stop offset=".55" stop-color="#14294a"/><stop offset="1" stop-color="#103843"/></linearGradient></defs>
+<rect width="960" height="440" rx="20" fill="url(#bg)"/>
+<g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+<text x="480" y="50" font-size="20" font-weight="700" letter-spacing="3" fill="#65d5dc">REDACCIÓN ACADÉMICA · APA 7</text>
+<text x="480" y="112" font-size="38" font-weight="800" fill="#f5f9ff">CAMBIAR TRES PALABRAS</text>
+<text x="480" y="164" font-size="46" font-weight="800" fill="#f6cb77">NO ES PARAFRASEAR</text>
+<g stroke-width="2.5" fill="#0d1726"><rect x="46" y="210" width="264" height="130" rx="17" stroke="#38b9c9"/><rect x="348" y="210" width="264" height="130" rx="17" stroke="#958be4"/><rect x="650" y="210" width="264" height="130" rx="17" stroke="#38b9c9"/></g>
+<g fill="#eef3ff" font-size="23" font-weight="700"><text x="178" y="261">1. COMPRENDE</text><text x="480" y="261">2. REFORMULA</text><text x="782" y="261">3. CITA</text></g>
+<g fill="#b7c7d6" font-size="17"><text x="178" y="296">Identifica la idea</text><text x="480" y="296">Usa tu propia voz</text><text x="782" y="296">Reconoce la fuente</text></g>
+<path d="M315 275h27m-11-9 9 9-9 9M617 275h27m-11-9 9 9-9 9" fill="none" stroke="#65d5dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="394" font-size="19" fill="#a7b0c5">JM · Investiga y aprende</text></g></svg>
